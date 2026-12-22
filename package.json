@@ -90,7 +90,7 @@
     "drizzle-orm": "^0.45.2",
     "mailauth": "^4.13.3",
     "mimetext": "^3.0.28",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.27.0",
     "nanoid": "^5.1.16",
     "next": "16.3.3",
     "nodemailer": "^10.0.9",
